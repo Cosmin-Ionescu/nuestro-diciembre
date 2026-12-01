@@ -1,0 +1,96 @@
+/* ============================================================
+   ✏️  AQUÍ SE EDITA TODO. No hace falta tocar index.html.
+   ============================================================
+   Cada día (1–24) es un objeto con estos campos (todos opcionales):
+     emoji   : el emoji que aparece al abrir la puerta
+     titulo  : título de la tarjeta
+     texto   : el mensaje. Usa \n para saltos de línea.
+               Si lo dejas vacío (''), ese día sale un mensaje por defecto
+               ("te la doy en persona"), así nunca se ve nada roto.
+               FOTOS DENTRO DEL TEXTO: escribe [[fotos/nombre.jpg]] en el punto exacto
+               donde quieras que aparezca la foto. Ejemplo: 'Mira esto…[[fotos/italia.jpg]]¿Te acuerdas?'
+     foto    : foto(s) arriba del todo, antes del texto: 'fotos/a.jpg' o ['fotos/a.jpg', 'fotos/b.jpg']
+     pie     : texto bajo la foto (estilo polaroid)
+     enlace  : botón extra, p. ej. { texto: '🎵 Escúchala', url: 'https://open.spotify.com/...' }
+               (audios/vídeos: súbelos a Google Drive o YouTube "no listado" y pega el enlace)
+     especial: true -> fuegos artificiales al abrir
+
+   El calendario tiene tantas puertas como días haya en esta lista (ahora 24).
+
+   Cada puerta se desbloquea sola el día N de diciembre a las 00:00 hora de España.
+   La hora se toma del servidor de la web, no del móvil: cambiar la fecha del móvil no abre nada.
+   Si la web está abierta a medianoche, la puerta nueva se abre sola con animación.
+
+   Enlace directo a un día:   tuweb.com/?dia=5
+   Vista previa (todo abierto, solo para ti):   tuweb.com/?preview=TU_CLAVE  (la clave de abajo)
+
+   ⚠️ Escribe cada día justo antes de que toque (o la noche anterior) y vuelve a subir la web.
+      Lo que ya esté escrito aquí se puede leer mirando el código fuente.
+   ============================================================ */
+
+window.CONFIG = {
+  anio: 2026,            // año del calendario (aniversario el 19/12 de este año)
+  clavePreview: 'cambia-esta-clave',  // ✏️ pon una palabra secreta solo tuya
+  nombre: 'Mi amor',     // sale en el sobre: "Para: ..."
+  firma: '— Con todo mi amor, tu novio Cosmin'
+};
+
+window.DIAS = [
+  /* ---------- Semana 1: el principio ---------- */
+
+  /* 1 */ { emoji: '👀', titulo: 'Empieza la cuenta atrás',
+    texto: 'De aquí a Nochebuena, cada mañana se abre una puerta nueva con un trocito de nuestra historia. Solo una al día… y sin trampas, mi bombonsito bonito.\n\n' +
+      'En este día, hace un año, todavía no nos conocíamos, pero notaba a alguien que me observaba en la oscuridad…' +
+      '[[fotos/dia1-homer.webp]]' +
+      '…y ahí empecé a sospechar 👀' +
+      '[[fotos/dia1-gato2.png]]' +
+      'E incluso veces que no lo sabía, como cuando estabas en el laboratorio de al lado centrifugando.' +
+      '[[fotos/dia1-gato1.png]]' +
+      'Poco a poco fui saliendo de dudas, hasta el día que me seguiste en Instagram, que fue una gran sorpresa jaajaja\n\n' +
+      'Mañana sigue la historia. Que tengas un gran día, y recuerda: un día menos para un añito.\n\n' +
+      'Te quiero ❤️' },
+
+  /* Días 2–24: vacíos a propósito. El texto de cada día está en ../borradores-calendario/dias-completo.js
+     Cada noche copia de ahí el bloque del día siguiente, pégalo aquí sustituyendo su {} y vuelve a subir la web. */
+  /* 2 */ { emoji: '🏢', titulo: 'Aquel trabajo',
+    texto: 'Y en ese sitio tan horrible llamado UCAM HiTech, los días empezaron a ser más interesantes.\n\n' +
+      'Cuando pasabas y te miraba, esas miradas empezaron a ser diferentes… Y en secreto, para que no criticaran, íbamos soltando alguna sonrisa y dándonos piropos por mensajitos jejeje' +
+      '[[fotos/dia2-mensajes.jpg]]' +
+      'Y no solo eso: por fin alguien empezó a entenderme. Podía abrirme y decir lo que pensaba de ese sitio sin sentir que me juzgarían ni me dirían que tenía que conformarme.\n\n' +
+      'Me hiciste esos días más felices con cositas tan pequeñas pero que significaban mucho, como ponerme una notita en el pantalón:' +
+      '[[fotos/dia2-notita.jpg]]' +
+      'Esas cosas me alegraban mucho. Y es que ahora, viéndolo con perspectiva, no estaba nada mal: estábamos juntitos y nos escapábamos al baño cuando podíamos jajajaja.\n\n' +
+      'Pero en su momento estaba en un proceso de transición de una etapa de mi vida a otra, y fueron días muy difíciles. Solo quiero decirte gracias por estar ahí en esos días difíciles.\n\n' +
+      'Te quiero mucho ❤️' },
+  /* 3 */ { emoji: '🏠', titulo: 'Nuestro nido del amor',
+    texto: 'Y es que, sin habernos conocido todavía, algo me dijo que algo iba a pasar entre nosotros, y decidí cambiarme de apartamento.\n\n' +
+      'Cuando vi que ese presentimiento era cierto, me fui varios días a IKEA…' +
+      '[[fotos/dia3-ikea.jpg]]' +
+      'Quería que tuviéramos un sitio donde estar juntitos y a gusto, y compré cojines, sartenes, dos tacitas, dos vasitos, una alfombrita, plantitas y muchas cosas más. Y al final conseguí algo que parecía un hogar.' +
+      '[[fotos/dia3-hogar.jpg]]' +
+      'Ese hogar nos dio muchas risas…' +
+      '[[fotos/dia3-risas.jpg]]' +
+      '…momentos juntitos vigilando que no se cayera ninguno de la cama, y también discusiones que, a veces sin saber ni cómo, resolvimos. Y eso nos hizo más fuertes como pareja, porque por muy fea que fuera la pelea, los dos decidíamos arreglarlo para estar juntos.\n\n' +
+      'Hoy brindo por todos esos momentos en nuestro nido del amor 🥂' },
+  /* 4 */ {},
+  /* 5 */ {},
+  /* 6 */ {},
+  /* 7 */ {},
+  /* 8 */ {},
+  /* 9 */ {},
+  /* 10 */ {},
+  /* 11 */ {},
+  /* 12 */ {},
+  /* 13 */ {},
+  /* 14 */ {},
+  /* 15 */ {},
+  /* 16 */ {},
+  /* 17 */ {},
+  /* 18 */ {},
+  /* 19 */ {},
+  /* 20 */ {},
+  /* 21 */ {},
+  /* 22 */ {},
+  /* 23 */ {},
+  /* 24 */ {}
+];
