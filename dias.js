@@ -86,7 +86,10 @@ window.DIAS = [
     texto: 'Por ese día que te robaron el retrovisor jajajaja' +
       '[[fotos/dia6-retrovisor.jpg]]' +
       'Temí por mi vida al hacer la broma jajaja' },
-  /* 7 */ {},
+  /* 7 */ { emoji: '🌊', titulo: 'Nuestras escapadas',
+    texto: 'Por esas escapadas donde mi niña preciosa bonita me intentaba convencer de que Murcia estaba chula jajajaja' +
+      '[[fotos/dia7-murcia.png]]' +
+      '¡Qué buen arroz nos comimos! Hay que repetirlo 🥘' },
   /* 8 */ {},
   /* 9 */ {},
   /* 10 */ {},
