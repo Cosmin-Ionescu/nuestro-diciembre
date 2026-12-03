@@ -76,7 +76,7 @@ window.DIAS = [
     foto: 'https://i.ytimg.com/vi/xD5w5UpKB5Q/mqdefault.jpg', pie: 'Willylancien – Magique ✨',
     texto: 'Hoy toca honrar a la canción que seguramente más hemos escuchado juntos…\n\n' +
       'Mmmmmmmm… magic ✨' +
-      '[[fotos/dia4-homer.gif]]',
+      '[[fotos/dia4-homer.png]]',
     enlace: { texto: '▶️ Escúchala', url: 'https://www.youtube.com/watch?v=xD5w5UpKB5Q' } },
   /* 5 */ {},
   /* 6 */ {},
