@@ -93,7 +93,10 @@ window.DIAS = [
   /* 8 */ { emoji: '☢️', titulo: 'Días en Chernóbil',
     texto: 'Hoy brindamos por esos días en Chernóbil jajajaja 🥂' +
       '[[fotos/dia8-chernobil.png]]' },
-  /* 9 */ {},
+  /* 9 */ { emoji: '🫂', titulo: 'Siempre aquí para ti',
+    texto: 'Hoy solo quiero recordarte que hay gente que te quiere mucho y que la tienes cerca de ti: tu familia, Otto, Dora, Baby y tu niño.' +
+      '[[fotos/dia9-familia.png]]' +
+      'Y que, en cualquier situación en la que lo necesites, sepas que nos tienes aquí para ti ❤️' },
   /* 10 */ {},
   /* 11 */ {},
   /* 12 */ {},
