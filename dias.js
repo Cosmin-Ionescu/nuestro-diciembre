@@ -72,7 +72,12 @@ window.DIAS = [
       '[[fotos/dia3-risas.jpg]]' +
       '…momentos juntitos vigilando que no se cayera ninguno de la cama, y también discusiones que, a veces sin saber ni cómo, resolvimos. Y eso nos hizo más fuertes como pareja, porque por muy fea que fuera la pelea, los dos decidíamos arreglarlo para estar juntos.\n\n' +
       'Hoy brindo por todos esos momentos en nuestro nido del amor 🥂' },
-  /* 4 */ {},
+  /* 4 */ { emoji: '🎵', titulo: 'Nuestra canción',
+    foto: 'https://i.ytimg.com/vi/xD5w5UpKB5Q/mqdefault.jpg', pie: 'Willylancien – Magique ✨',
+    texto: 'Hoy toca honrar a la canción que seguramente más hemos escuchado juntos…\n\n' +
+      'Mmmmmmmm… magic ✨' +
+      '[[fotos/dia4-homer.gif]]',
+    enlace: { texto: '▶️ Escúchala', url: 'https://www.youtube.com/watch?v=xD5w5UpKB5Q' } },
   /* 5 */ {},
   /* 6 */ {},
   /* 7 */ {},
@@ -94,3 +99,10 @@ window.DIAS = [
   /* 23 */ {},
   /* 24 */ {}
 ];
+
+// Miniaturas de YouTube (i.ytimg.com/vi/ID/...) usadas como foto: al tocarlas se abre el vídeo.
+document.addEventListener('click', e => {
+  const img = e.target.closest && e.target.closest('img[src*="ytimg.com/vi/"]');
+  if (img) window.open('https://www.youtube.com/watch?v=' + img.src.split('/vi/')[1].split('/')[0], '_blank', 'noopener');
+});
+document.head.insertAdjacentHTML('beforeend', '<style>img[src*="ytimg.com/vi/"]{cursor:pointer}</style>');
