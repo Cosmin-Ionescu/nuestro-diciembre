@@ -90,7 +90,9 @@ window.DIAS = [
     texto: 'Por esas escapadas donde mi niña preciosa bonita me intentaba convencer de que Murcia estaba chula jajajaja' +
       '[[fotos/dia7-murcia.png]]' +
       '¡Qué buen arroz nos comimos! Hay que repetirlo 🥘' },
-  /* 8 */ {},
+  /* 8 */ { emoji: '☢️', titulo: 'Días en Chernóbil',
+    texto: 'Hoy brindamos por esos días en Chernóbil jajajaja 🥂' +
+      '[[fotos/dia8-chernobil.png]]' },
   /* 9 */ {},
   /* 10 */ {},
   /* 11 */ {},
