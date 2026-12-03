@@ -77,7 +77,11 @@ window.DIAS = [
     texto: 'Hoy toca honrar a la canción que seguramente más hemos escuchado juntos…\n\n' +
       'Mmmmmmmm… magic ✨',
     enlace: { texto: '▶️ Escúchala', url: 'https://www.youtube.com/watch?v=xD5w5UpKB5Q' } },
-  /* 5 */ {},
+  /* 5 */ { emoji: '🐾', titulo: 'Días en familia',
+    texto: 'Por esos días en familia, con la Dora amasándome la barriga y Otto lamiéndome el pie jajajajaja' +
+      '[[fotos/dia5-familia.png]]' +
+      'Y qué decir de septiembre, un mes de transición que pasamos en tu casa, y donde salieron las rimas legendarias:\n\n' +
+      '«Otto se tiene un moto, siempre monta un alboroto…» 🎤' },
   /* 6 */ {},
   /* 7 */ {},
   /* 8 */ {},
