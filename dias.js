@@ -82,7 +82,10 @@ window.DIAS = [
       '[[fotos/dia5-familia.png]]' +
       'Y qué decir de septiembre, un mes de transición que pasamos en tu casa, y donde salieron las rimas legendarias:\n\n' +
       '«Otto tiene un moto, siempre monta un alboroto…» 🎤' },
-  /* 6 */ {},
+  /* 6 */ { emoji: '🚗', titulo: 'El retrovisor',
+    texto: 'Por ese día que te robaron el retrovisor jajajaja' +
+      '[[fotos/dia6-retrovisor.jpg]]' +
+      'Temí por mi vida al hacer la broma jajaja' },
   /* 7 */ {},
   /* 8 */ {},
   /* 9 */ {},
