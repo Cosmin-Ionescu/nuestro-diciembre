@@ -81,7 +81,7 @@ window.DIAS = [
     texto: 'Por esos días en familia, con la Dora amasándome la barriga y Otto lamiéndome el pie jajajajaja' +
       '[[fotos/dia5-familia.png]]' +
       'Y qué decir de septiembre, un mes de transición que pasamos en tu casa, y donde salieron las rimas legendarias:\n\n' +
-      '«Otto se tiene un moto, siempre monta un alboroto…» 🎤' },
+      '«Otto tiene un moto, siempre monta un alboroto…» 🎤' },
   /* 6 */ {},
   /* 7 */ {},
   /* 8 */ {},
