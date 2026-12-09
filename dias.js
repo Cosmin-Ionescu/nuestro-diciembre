@@ -138,10 +138,10 @@ window.DIAS = [
   /* 20 */ { emoji: '🎂', titulo: 'Nuestros cumples',
     texto: 'Hoy, día 20, me gustaría celebrar un día que me hizo mucha ilusión: mi cumple.\n\n' +
       'Mi niña me hizo una sorpresita muy bonita por la mañana y me puso muy contento. No me lo esperaba y me gustó mucho 🥰' +
-      '[[fotos/dia20-sorpresa.png]]' +
-      'Hoy brindo por esos cumples que hemos estado juntos…' +
       '[[fotos/dia20-cumple-ella.png]]' +
       '[[fotos/dia20-cumple-el.png]]' +
+      'Hoy brindo por esos cumples que hemos estado juntos…' +
+      '[[fotos/dia20-sorpresa.png]]' +
       '…y por los muchos que nos quedan juntos 🎉' },
   /* 21 */ { emoji: '😎', titulo: 'Guaposh',
     texto: 'Hoy brindo porque los dosh somosh guaposh… y esta foto lo delata 😎' +
