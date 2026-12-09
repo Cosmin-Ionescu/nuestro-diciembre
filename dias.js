@@ -109,7 +109,9 @@ window.DIAS = [
   /* 12 */ { emoji: '🌸', titulo: 'Fiestas de Primavera',
     texto: 'Aquí, mi niña, bien elegante y guapa, me llevó a probar la comida de su tierra y a recoger lucecitas por la ciudad ✨' +
       '[[fotos/dia12-primavera.png]]' },
-  /* 13 */ {},
+  /* 13 */ { emoji: '🏉', titulo: 'El pase',
+    texto: 'Mi niña, en vez de recoger mi pase, me hacía fotos 😭😭😭' +
+      '[[fotos/dia13-pase.png]]' },
   /* 14 */ {},
   /* 15 */ {},
   /* 16 */ {},
