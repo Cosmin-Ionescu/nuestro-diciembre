@@ -125,7 +125,11 @@ window.DIAS = [
   /* 16 */ { emoji: '☀️', titulo: 'Mi tierra',
     texto: 'Hoy brindo por esos días enseñándote mi tierra, dando paseítos y tomando el sol ☀️' +
       '[[fotos/dia16-paseos.png]]' },
-  /* 17 */ {},
+  /* 17 */ { emoji: '🚗', titulo: 'Nuestros findes',
+    texto: 'Hoy brindo porque, aunque para conseguir nuestro objetivo tuvimos que separarnos durante un tiempo, nos las apañamos para vernos lo máximo posible…' +
+      '[[fotos/dia17-coche.png]]' +
+      '…y de ahí han salido findes muy chulos con mi niña 🥰' +
+      '[[fotos/dia17-ascensor.png]]' },
   /* 18 */ {},
   /* 19 */ {},
   /* 20 */ {},
