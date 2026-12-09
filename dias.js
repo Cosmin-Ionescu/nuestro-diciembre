@@ -97,7 +97,11 @@ window.DIAS = [
     texto: 'Hoy solo quiero recordarte que hay gente que te quiere mucho y que la tienes cerca de ti: tu familia, Otto, Dora, Baby y tu niño.' +
       '[[fotos/dia9-familia.png]]' +
       'Y que, en cualquier situación en la que lo necesites, sepas que nos tienes aquí para ti ❤️' },
-  /* 10 */ {},
+  /* 10 */ { emoji: '🪟', titulo: 'La ventana de control',
+    texto: 'Hoy brindo por todos esos momentos de vigilancia desde la ventana de control 👀' +
+      '[[fotos/dia10-ventana-noche.png]]' +
+      '…hasta que mi niña subía y cruzaba la esquina 🥰' +
+      '[[fotos/dia10-ventana-dia.png]]' },
   /* 11 */ {},
   /* 12 */ {},
   /* 13 */ {},
