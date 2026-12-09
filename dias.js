@@ -122,7 +122,9 @@ window.DIAS = [
       'Tras la noche de San Valentín, aunque los dos ya sabíamos que éramos novios, quise pedírtelo.' +
       '[[fotos/dia15-rosa.png]]' +
       'Lo suyo habría sido el día antes, con las flores… pero obviamente había que darle un giro inesperado, y te lo pedí al día siguiente en el piso jajajaja ❤️' },
-  /* 16 */ {},
+  /* 16 */ { emoji: '☀️', titulo: 'Mi tierra',
+    texto: 'Hoy brindo por esos días enseñándote mi tierra, dando paseítos y tomando el sol ☀️' +
+      '[[fotos/dia16-paseos.png]]' },
   /* 17 */ {},
   /* 18 */ {},
   /* 19 */ {},
