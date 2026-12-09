@@ -130,7 +130,10 @@ window.DIAS = [
       '[[fotos/dia17-coche.png]]' +
       '…y de ahí han salido findes muy chulos con mi niña 🥰' +
       '[[fotos/dia17-ascensor.png]]' },
-  /* 18 */ {},
+  /* 18 */ { emoji: '😂', titulo: 'Nuestras risas',
+    texto: 'Hoy brindo por todas esas risas juntos, que no han sido pocas…' +
+      '[[fotos/dia18-risas.png]]' +
+      '…y por las muchísimas que nos faltan ❤️' },
   /* 19 */ {},
   /* 20 */ {},
   /* 21 */ {},
