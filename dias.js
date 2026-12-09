@@ -117,7 +117,10 @@ window.DIAS = [
       '[[fotos/dia14-ohrid.png]]' +
       'Estábamos en otro país, lloviendo, sin alojamiento y con los del Airbnb dándonos largas… y, en vez de frustrarnos el uno con el otro, fuimos a por la solución: sin discutir, sin estresarnos, y lo arreglamos.\n\n' +
       'Y eso dice mucho ❤️' },
-  /* 15 */ {},
+  /* 15 */ { emoji: '💍', titulo: '15 de febrero',
+    texto: 'Hoy es un día especial.\n\n' +
+      'Tras la noche de San Valentín, aunque los dos ya sabíamos que éramos novios, quise pedírtelo.\n\n' +
+      'Lo suyo habría sido el día antes, con las flores… pero obviamente había que darle un giro inesperado, y te lo pedí al día siguiente en el piso jajajaja ❤️' },
   /* 16 */ {},
   /* 17 */ {},
   /* 18 */ {},
