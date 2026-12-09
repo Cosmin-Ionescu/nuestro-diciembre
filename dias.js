@@ -112,7 +112,11 @@ window.DIAS = [
   /* 13 */ { emoji: '🏉', titulo: 'El pase',
     texto: 'Mi niña, en vez de recoger mi pase, me hacía fotos 😭😭😭' +
       '[[fotos/dia13-pase.png]]' },
-  /* 14 */ {},
+  /* 14 */ { emoji: '🌧️', titulo: 'El piso de Ohrid',
+    texto: 'Esta foto es del piso de Ohrid, y la pongo porque, aunque en principio fue un día malo, creo que no nos dimos cuenta de lo que podía llegar a significar.' +
+      '[[fotos/dia14-ohrid.png]]' +
+      'Estábamos en otro país, lloviendo, sin alojamiento y con los del Airbnb dándonos largas… y, en vez de frustrarnos el uno con el otro, fuimos a por la solución: sin discutir, sin estresarnos, y lo arreglamos.\n\n' +
+      'Y eso dice mucho ❤️' },
   /* 15 */ {},
   /* 16 */ {},
   /* 17 */ {},
