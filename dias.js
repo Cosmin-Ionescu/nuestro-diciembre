@@ -136,7 +136,9 @@ window.DIAS = [
       '…y por las muchísimas que nos faltan ❤️' },
   /* 19 */ {},
   /* 20 */ {},
-  /* 21 */ {},
+  /* 21 */ { emoji: '😎', titulo: 'Guaposh',
+    texto: 'Hoy brindo porque los dosh somosh guaposh… y esta foto lo delata 😎' +
+      '[[fotos/dia21-guaposh.png]]' },
   /* 22 */ {},
   /* 23 */ {},
   /* 24 */ {}
