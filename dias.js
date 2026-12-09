@@ -102,8 +102,13 @@ window.DIAS = [
       '[[fotos/dia10-ventana-noche.png]]' +
       '…hasta que mi niña subía y cruzaba la esquina 🥰' +
       '[[fotos/dia10-ventana-dia.png]]' },
-  /* 11 */ {},
-  /* 12 */ {},
+  /* 11 */ { emoji: '📸', titulo: 'Nuestra primera foto',
+    texto: 'Esta es la primera foto que recuerdo que nos hicimos.' +
+      '[[fotos/dia11-primera-foto.png]]' +
+      '¡Qué guapetones estábamos aquí! Me parece que veníamos de una cita, ¿te acuerdas? 🥰' },
+  /* 12 */ { emoji: '🌸', titulo: 'Fiestas de Primavera',
+    texto: 'Aquí, mi niña, bien elegante y guapa, me llevó a probar la comida de su tierra y a recoger lucecitas por la ciudad ✨' +
+      '[[fotos/dia12-primavera.png]]' },
   /* 13 */ {},
   /* 14 */ {},
   /* 15 */ {},
