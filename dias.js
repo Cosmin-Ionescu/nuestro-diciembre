@@ -139,7 +139,11 @@ window.DIAS = [
   /* 21 */ { emoji: '😎', titulo: 'Guaposh',
     texto: 'Hoy brindo porque los dosh somosh guaposh… y esta foto lo delata 😎' +
       '[[fotos/dia21-guaposh.png]]' },
-  /* 22 */ {},
+  /* 22 */ { emoji: '🏛️', titulo: 'Nuestra ciudad favorita',
+    texto: '¡Qué maravilloso día en nuestra ciudad favorita, una de las mayores maravillas de España!' +
+      '[[fotos/dia22-ciudad.png]]' +
+      '(Mi niña, bien expresiva 😂)\n\n' +
+      'Por lo menos comimos panecitos ricos 🥖' },
   /* 23 */ {},
   /* 24 */ {}
 ];
