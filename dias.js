@@ -151,7 +151,10 @@ window.DIAS = [
       '[[fotos/dia22-ciudad.png]]' +
       '(Mi niña, bien expresiva 😂)\n\n' +
       'Por lo menos comimos panecitos ricos 🥖' },
-  /* 23 */ {},
+  /* 23 */ { emoji: '🐈', titulo: 'Nuestros amigos de Estambul',
+    texto: 'Hoy toca recordar a nuestros amigos de Estambul, fieles amigos que nos esperaban en la puerta 🐾' +
+      '[[fotos/dia23-gatos.jpg]]' +
+      '¡Por los muchos michilais y firulais que conozcamos en la vida! 🥂' },
   /* 24 */ {}
 ];
 
