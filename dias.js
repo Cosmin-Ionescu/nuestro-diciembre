@@ -155,7 +155,12 @@ window.DIAS = [
     texto: 'Hoy toca recordar a nuestros amigos de Estambul, fieles amigos que nos esperaban en la puerta 🐾' +
       '[[fotos/dia23-gatos.jpg]]' +
       '¡Por los muchos michilais y firulais que conozcamos en la vida! 🥂' },
-  /* 24 */ {}
+  /* 24 */ { emoji: '🎁', titulo: 'Mi mayor regalo', especial: true,
+    texto: 'Hoy no hay foto, porque quiero dedicarte unas palabras.\n\n' +
+      'No sé qué me vas a regalar estas Navidades, solo quiero que sepas que mi mayor regalo eres tú, por estar ahí apoyándome, queriéndome cada día y preocupándote por mí.\n\n' +
+      'Gracias por todo lo que haces. Tienes un gran corazón y me alegra que seas mi pareja. Tú eres mi regalo.\n\n' +
+      'Te quiero ❤️\n\n' +
+      'Vamos a disfrutar estas Navidades juntitos, mi biscoshito de canelita con almendra 🎄' }
 ];
 
 // Miniaturas de YouTube (i.ytimg.com/vi/ID/...) usadas como foto: al tocarlas se abre el vídeo.
